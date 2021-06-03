@@ -2,7 +2,7 @@
 
 ## Welcome to the ngPlant wiki!
 
-* User Guide
+* [User Guide](User-Guide)
 
 ***
 
