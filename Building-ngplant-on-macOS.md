@@ -12,11 +12,11 @@
     $ cd ~/tmp/ngplant
   ```
 
-  - Get latest **ngplant** sources (**Mercurial** can be downloaded here: http://mercurial.selenic.com/).
+- Get latest **ngplant** sources (**Mercurial** can be downloaded here: http://mercurial.selenic.com/).
 
-    ```bash
-    $ hg clone http://hg.code.sf.net/p/ngplant/code ngplant-latest
-    ```
+  ```bash
+  $ hg clone http://hg.code.sf.net/p/ngplant/code ngplant-latest
+  ```
 
 - Download **scons** tool. We will use **scons-local** package. It can be downloaded here: http://www.scons.org/download.php . At the time of this writing latest version of **scons-local** package is 2.3.0, so package to download is *scons-local-2.3.0.tar.gz* (http://prdownloads.sourceforge.net/scons/scons-local-2.3.0.tar.gz). Put downloaded package to *~/tmp/ngplant directory*.
 
