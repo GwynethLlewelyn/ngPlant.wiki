@@ -8,10 +8,10 @@
 
 ## Information on this wiki 
 
-* [User Guide](User-Guide.md)
+* [User Guide](User-Guide)
 
 ***
 
-* [Building ngplant on macOS](Building-ngplant-on-macOS.md)
-* [Building ngplant on Ubuntu](Building-ngplant-on-Ubuntu.md)
+* [Building ngplant on macOS](Building-ngplant-on-macOS)
+* [Building ngplant on Ubuntu](Building-ngplant-on-Ubuntu)
 

@@ -67,8 +67,6 @@
   $ cd ~/tmp/ngplant
   ```
 
-  
-
 - Download latest ngplant sources:
 
   ```bash
@@ -81,6 +79,3 @@
   $ cd ngplant
   $ scons
   ```
-
-  
-

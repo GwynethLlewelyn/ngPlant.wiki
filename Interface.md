@@ -1,4 +1,4 @@
-Prev: [Introduction](Introduction.md) Next:[Modeling](Modeling.md)
+Prev: [Introduction](Introduction) Next:[Modeling](Modeling)
 
 # General GUI layout
 
@@ -46,4 +46,4 @@ Curve editor is shown at the picture on the right. White line at figure represen
 
 Curve editor size can be changed in *Preferences* dialog (*File*->*Preferences...*->*Misc.*->*Curve control ...*).
 
-Prev: [Introduction](Introduction.md) Next:[Modeling](Modeling.md)
+Prev: [Introduction](Introduction) Next:[Modeling](Modeling)

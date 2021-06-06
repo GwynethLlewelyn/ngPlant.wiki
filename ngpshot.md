@@ -1,4 +1,4 @@
-Prev:[Modeling](Modeling.md)
+Prev:[Modeling](Modeling)
 
 # General description
 
@@ -11,7 +11,7 @@ With **ngpshot** utility you can create images of designed plants from different
 # Usage
 
 ```bash
-ngpshot [options] {_modelfile_} {_imagefile_}
+$ ngpshot [options] {_modelfile_} {_imagefile_}
 ```
 
 Supported options are:
@@ -33,4 +33,4 @@ Supported options are:
 
 *shaders* directory contains two shader programs (two vertex-fragment shader pairs). *ngplant_default_vs.glsl* and *ngplant_default_fs.glsl* shaders may be used to generate color image of plant and *ngpshot_nor_vs.glsl* and *ngpshot_nor_fs.glsl* shaders may be used to create normal map.
 
-Prev:[Modeling](Modeling.md)
+Prev:[Modeling](Modeling)

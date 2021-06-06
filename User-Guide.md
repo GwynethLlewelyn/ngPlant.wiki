@@ -1,5 +1,6 @@
-* [Introduction](Introduction.md)
-* [Interface](Interface.md)
-* [Modeling](Modeling.md)
-* [`ngpshot`](npgshot.md) - plant image generation utility
+# User Guide
 
+* [Introduction](Introduction)
+* [Interface](Interface)
+* [Modeling](Modeling)
+* [`ngpshot`](npgshot.md) - plant image generation utility

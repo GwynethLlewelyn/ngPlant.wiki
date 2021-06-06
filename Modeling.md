@@ -1,4 +1,4 @@
-Prev:[Interface](Interface.md) Next:[ngpshot](ngpshot.md)
+Prev:[Interface](Interface.md) Next:[ngpshot](ngpshot)
 
 - [Overview](#overview)
 - Stem models
@@ -44,7 +44,7 @@ There are three sections in tube stem model parameter panel. First section named
 
 ![img](images/Userguide_tubeaxislenbranchsample.png)
 
-*Variation* parameter defines amount of randomness which will be applied to base length. Zero value disables randomization. Value of 1.0 for this parameter allows base length to be in range [0..2*base length](0..2*base length).
+*Variation* parameter defines amount of randomness which will be applied to base length. Zero value disables randomization. Value of 1.0 for this parameter allows base length to be in range \[0..2*base length\].
 
 ![img](images/Userguide_tubeaxislenvarsample.png)
 
@@ -177,4 +177,4 @@ It is possible to enable special *billboard* mode for the *Quad* branches. In *s
 
 *Transparency control* section allows to control how reference alpha value used in alpha-test changes, depending on current level of detail. Changing reference alpha value smoothly allows to prevent branches from being abruptly appeared or disappeared provided that alpha channel of diffuse color texture contains randomly generated alpha values in opaque regions (usually pixels in such regions have alpha value 1.0). To enable transparency control check *Control enabled* checkbox and set *Fade-in* parameter to the LOD at which branch should be fully invisible (reference alpha value is 0.0) and *Fade-out* parameter to the LOD at which branch should be fully visible (reference alpha value is 1.0).
 
-Prev:[Interface](Interface.md) Next:[ngpshot](ngpshot.md)
+Prev:[Interface](Interface) Next:[ngpshot](ngpshot)
