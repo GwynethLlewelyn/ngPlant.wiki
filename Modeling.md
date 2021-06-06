@@ -1,4 +1,4 @@
-Prev:[Interface](https://sourceforge.net/p/ngplant/wiki/User_Guide_Interface/) Next:[ngpshot](https://sourceforge.net/p/ngplant/wiki/User_Guide_ngpshot/)
+Prev:[Interface](Interface.md) Next:[ngpshot](ngpshot.md)
 
 - [Overview](#overview)
 - Stem models
@@ -177,4 +177,4 @@ It is possible to enable special *billboard* mode for the *Quad* branches. In *s
 
 *Transparency control* section allows to control how reference alpha value used in alpha-test changes, depending on current level of detail. Changing reference alpha value smoothly allows to prevent branches from being abruptly appeared or disappeared provided that alpha channel of diffuse color texture contains randomly generated alpha values in opaque regions (usually pixels in such regions have alpha value 1.0). To enable transparency control check *Control enabled* checkbox and set *Fade-in* parameter to the LOD at which branch should be fully invisible (reference alpha value is 0.0) and *Fade-out* parameter to the LOD at which branch should be fully visible (reference alpha value is 1.0).
 
-Prev:[Interface](https://sourceforge.net/p/ngplant/wiki/User_Guide_Interface/) Next:[ngpshot](https://sourceforge.net/p/ngplant/wiki/User_Guide_ngpshot/)
+Prev:[Interface](Interface.md) Next:[ngpshot](ngpshot.md)
