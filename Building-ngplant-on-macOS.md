@@ -49,15 +49,15 @@ Also note that **ngPlant** includes an obsolete and outdated Lua package; newer 
 
 - Go to the `Developer` directory:
   ```bash
-  $ cd ~/Developer~
+  $ cd ~/Developer
   ```
 - Clone it from GitHub:
   ```bash
   $ git clone https://github.com/stager13/ngplant.git
   ```
-  __**Note 1:**__ Apple includes a reasonably recent version of `git` with macOS; if you wish to run the latest of the latest, since you now have Homebrew installed, you can get it simply with the `brew install git` command
+  **Note 1:** Apple includes a reasonably recent version of `git` with macOS; if you wish to run the latest of the latest, since you now have Homebrew installed, you can get it simply with the `brew install git` command
 
-  __**Note 2:**__ The version of **ngPlant** in SourceForge is _not_ being updated any longer; if you prefer to use Mercurial (as described on the old instructions), you may try to use the [Git plugin for Mercurial](https://hg-git.github.io/)
+  **Note 2:** The version of **ngPlant** in SourceForge is _not_ being updated any longer; if you prefer to use Mercurial (as described on the old instructions), you may try to use the [Git plugin for Mercurial](https://hg-git.github.io/)
 
 ### Compile `ngPlant`
 
@@ -89,20 +89,20 @@ $ cd ~/Downloads
 $ ~/Developer/ngplant/devtools/macosx/mkdmg.sh ~/Developer/ngplant/
 ```
 
-Now go to the Finder, and under the Downloads folder you should have a DMG image with an application inside that you can install as usual.
+Now go to the Finder, and under the Downloads folder you should have a `.DMG` image with an application inside that you can install as usual.
 
 Note that, on Retina displays, the application might look blurry. Theoretically, adding
 ```xml
 <key>NSPrincipalClass</key>
 <string>NSApplication</string>
 ```
-to `~/Developer/ngplant/devtools/macosx/Info.plist` should fix this, but if you have trouble with the display resolution, remove those two lines, delete the `ngPlant` application, and create the `DMG` image again, running the above commands, and just install the application again, as usual. See how the changes look now.
+to `~/Developer/ngplant/devtools/macosx/Info.plist` should fix this, but if you have trouble with the display resolution, remove those two lines, delete the `ngPlant` application, and create the `.DMG` image again, running the above commands, and just install the application again, as usual. See how the changes look now.
 
 ## Old version of the instructions
 
 #### (kept here for historical purposes)
 
-__**Note:**__ The instructions below were part of the original package, at a time where Homebrew was not so popular, and `ngPlant` was still maintained at SourceForge. The actual version numbers will very likely be outdated, and, worse than that, the recommended patches to get the required libraries to build will almost certainly not work any longer. Therefore, _caveat utilitor_. Nevertheless, in some scenarios — such as running on a Mac using macOS below 10.9 — these old instructions might still be useful for someone, and they're reproduced below:
+**Note:** The instructions below were part of the original package, at a time where Homebrew was not so popular, and `ngPlant` was still maintained at SourceForge. The actual version numbers will very likely be outdated, and, worse than that, the recommended patches to get the required libraries to build will almost certainly not work any longer. Therefore, _caveat utilitor_. Nevertheless, in some scenarios — such as running on a Mac using macOS below 10.9 — these old instructions might still be useful for someone, and they're reproduced below:
 
 ### Instructions to build `ngPlant` before macOS 10.9 and/or without Homebrew
 
