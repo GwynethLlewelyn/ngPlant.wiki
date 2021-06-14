@@ -77,8 +77,6 @@ Depending on your hardware, this should take 1-5 minutes. You may safely disrega
   ```
   This should give you the same clean environment as you started with.
 
-3. At the time of writing (20210612), Homebrew had a _serious_ bug on the formula that creates the necessary symbolic links for `wxWidgets`. I've posted a [temporary workaround on GitHub](https://github.com/wxMaxima-developers/wxmaxima/issues/1441#issuecomment-859973652); I'm expecting that this gets shortly addressed and fixed (when that happens, it's possible that my workaround is not accessible any longer — a good sign!).
-
 ### Create a `.DMG` installation package
 
 This is an optional step, but I found that it fixes a lot of issues. You _can_ run `~/Developer/ngplant/ngplant` directly, but it will lack some of the functionality (for some unknown reason).
